@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Données téléchargées et traitées
+data/raw/*
+data/processed/*
+
+# Base vectorielle
+chroma_data/
+
+# Modèles locaux
+models/
+*.gguf
+
+# Docker et logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
