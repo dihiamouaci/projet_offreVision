@@ -1,17 +1,20 @@
-[project]
-name = "projet-offrevision"
-version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-authors = [
-    { name = "dihiamouaci", email = "dihiamouaci@gmail.com" }
-]
-requires-python = ">=3.15"
-dependencies = []
 
-[project.scripts]
-projet-offrevision = "projet_offrevision:main"
+[project]
+name = "offrevision"
+version = "0.1.0"
+description = "Plateforme intelligente d'analyse des appels d'offres publics basée sur le RAG"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "pandas>=3.1.2",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
 
 [build-system]
-requires = ["uv_build>=0.13.7,<0.14.0"]
-build-backend = "uv_build"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/projet_offrevision"]

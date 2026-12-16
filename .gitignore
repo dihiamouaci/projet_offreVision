@@ -31,3 +31,13 @@ models/
 # Système
 .DS_Store
 Thumbs.db
+
+# Tests et outils Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Fichiers de compilation et distribution
+build/
+dist/
+*.egg-info/
