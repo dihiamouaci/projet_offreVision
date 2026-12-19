@@ -33,3 +33,38 @@ def get_latest_notices(limit: int = 5) -> dict:
 
     return response.json()
  
+ 
+def save_notices(data: dict) -> Path:
+    """
+    Sauvegarde les avis BOAMP au format JSON dans data/raw/boamp/.
+    """
+
+    project_root = Path(__file__).resolve().parents[3]
+
+    output_dir = project_root / "data" / "raw" / "boamp"
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    output_file = output_dir / "notices.json"
+
+    with output_file.open("w", encoding="utf-8") as file:
+        json.dump(data, file, ensure_ascii=False, indent=4)
+
+    return output_file
+
+
+def save_notices(data: dict) -> Path:
+    """
+    Sauvegarde les avis BOAMP au format JSON dans data/raw/boamp/.
+    """
+
+    project_root = Path(__file__).resolve().parents[3]
+
+    output_dir = project_root / "data" / "raw" / "boamp"
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    output_file = output_dir / "notices.json"
+
+    with output_file.open("w", encoding="utf-8") as file:
+        json.dump(data, file, ensure_ascii=False, indent=4)
+
+    return output_file
